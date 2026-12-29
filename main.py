@@ -1,0 +1,1 @@
+print("Mayo the outside of 2 sourdough slices, fill with grated sharp cheddar, mozzarella and thin apple, cook low under a lid 3 min per side till deep gold — let cheese spill for a crispy frico skirt.")
